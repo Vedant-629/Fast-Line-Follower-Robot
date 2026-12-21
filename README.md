@@ -3,7 +3,7 @@ A high-speed autonomous line-following robot developed for TechnoXian 2024, feat
 
 # Fast Line Follower Robot
 
-![Fast Line Follower Robot](Images/robot.jpg)
+![Fast Line Follower Robot](Images/FLF_3D_1.jpg)
 
 A high-speed autonomous line-following robot developed for the TechnoXian robotics competition, featuring a custom brushless drivetrain, integrated PCB chassis, active vacuum traction system, and PID-based line tracking.
 
