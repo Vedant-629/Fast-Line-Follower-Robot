@@ -1,0 +1,21 @@
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# CAD temporary and backup files
+*.f3d~
+*.autosave
+*.bak
+*-backups/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
