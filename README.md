@@ -248,6 +248,7 @@ See [Documentation/Documentation.md](Documentation/Documentation.md) for the det
 ```text
 Fast-Line-Follower-Robot/
 ├── README.md
+├── .gitignore
 ├── LICENSE
 ├── Documentation/
 │   └── Documentation.md
