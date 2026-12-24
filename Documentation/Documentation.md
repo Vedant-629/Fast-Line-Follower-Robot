@@ -1,4 +1,4 @@
-\# Fast Line Follower Robot
+# Fast Line Follower Robot
 
 
 
@@ -6,15 +6,15 @@ A high-speed autonomous line-following robot developed for the TechnoXian roboti
 
 
 
-!\[Project Banner](../Images/FLF_3D_1.png)
+![Project Banner](../Images/FLF_3D_1.png)
 
 
 
-\## Overview
+## Overview
 
 
 
-This project involves the design and development of a high-speed autonomous line follower robot built for the \*\*TechnoXian 2024\*\* competition.
+This project involves the design and development of a high-speed autonomous line follower robot built for the **TechnoXian 2024** competition.
 
 
 
@@ -30,33 +30,33 @@ The robot uses a Teensy 4.1 microcontroller, a Pololu QTR-16A analog reflectance
 
 
 
-\## Key Features
+## Key Features
 
 
 
-\- Custom 2:1 gear reduction assemblies for brushless motors.
+- Custom 2:1 gear reduction assemblies for brushless motors.
 
-\- RS2205 high-RPM brushless motors.
+- RS2205 high-RPM brushless motors.
 
-\- 3D-printed PETG gearbox and wheels.
+- 3D-printed PETG gearbox and wheels.
 
-\- Rubber-sleeved wheels for improved traction.
+- Rubber-sleeved wheels for improved traction.
 
-\- Configured Bluejay firmware on a 4-in-1 ESC for bidirectional motor operation.
+- Configured Bluejay firmware on a 4-in-1 ESC for bidirectional motor operation.
 
-\- Active vacuum traction system using an axial fan.
+- Active vacuum traction system using an axial fan.
 
-\- Pololu QTR-16A 16-channel analog reflectance sensor array.
+- Pololu QTR-16A 16-channel analog reflectance sensor array.
 
-\- Teensy 4.1-based control system.
+- Teensy 4.1-based control system.
 
-\- PID-based autonomous line-following algorithm.
+- PID-based autonomous line-following algorithm.
 
-\- Custom PCB serving as both the electronics platform and structural chassis.
+- Custom PCB serving as both the electronics platform and structural chassis.
 
 
 
-\## System Architecture
+## System Architecture
 
 
 
@@ -76,7 +76,7 @@ The robot consists of five primary subsystems:
 
 
 
-\### Control Architecture
+### Control Architecture
 
 
 
@@ -142,11 +142,11 @@ The vacuum traction system operates as an additional subsystem using a dedicated
 
 
 
-\## 1. Mechanical Design
+## 1. Mechanical Design
 
 
 
-\### Custom Gear Reduction Assembly
+### Custom Gear Reduction Assembly
 
 
 
@@ -162,19 +162,19 @@ To address this, custom gear reduction assemblies were designed and manufactured
 
 
 
-\*\*Design specifications:\*\*
+**Design specifications:**
 
 
 
-\- Gear reduction ratio: 2:1.
+- Gear reduction ratio: 2:1.
 
-\- Configuration: Single pair of gears.
+- Configuration: Single pair of gears.
 
-\- Motor arrangement: Independently geared left and right motors.
+- Motor arrangement: Independently geared left and right motors.
 
-\- Manufacturing process: 3D printing.
+- Manufacturing process: 3D printing.
 
-\- Material: PETG.
+- Material: PETG.
 
 
 
@@ -182,7 +182,7 @@ The reduction assembly lowers the output speed while increasing the available ou
 
 
 
-\### Custom Wheels
+### Custom Wheels
 
 
 
@@ -194,7 +194,7 @@ To improve grip on the competition track, rubber sleeves were stretched over the
 
 
 
-\### Integrated PCB Chassis
+### Integrated PCB Chassis
 
 
 
@@ -210,13 +210,13 @@ Key design considerations included:
 
 
 
-\- Compact component placement.
+- Compact component placement.
 
-\- Direct mounting of the drivetrain and other assemblies.
+- Direct mounting of the drivetrain and other assemblies.
 
-\- Integration of the ESC between the PCB and secure solder connections on both sides.
+- Integration of the ESC between the PCB and secure solder connections on both sides.
 
-\- Additional switches reserved for future functionality and expansion.
+- Additional switches reserved for future functionality and expansion.
 
 
 
@@ -224,11 +224,11 @@ This approach combined the electronics platform and mechanical mounting structur
 
 
 
-\## 2. Brushless Motor Drive System
+## 2. Brushless Motor Drive System
 
 
 
-\### RS2205 Brushless Motors
+### RS2205 Brushless Motors
 
 
 
@@ -244,7 +244,7 @@ However, bidirectional operation was necessary to support differential-drive ste
 
 
 
-\### 4-in-1 ESC and Bluejay Firmware
+### 4-in-1 ESC and Bluejay Firmware
 
 
 
@@ -264,7 +264,7 @@ The independent control of both motors enabled differential steering.
 
 
 
-\## 3. Active Vacuum Traction System
+## 3. Active Vacuum Traction System
 
 
 
@@ -280,17 +280,17 @@ The fan generates airflow through the shroud, creating a pressure difference int
 
 
 
-\*\*Objectives:\*\*
+**Objectives:**
 
 
 
-\- Increase the normal force acting on the wheels.
+- Increase the normal force acting on the wheels.
 
-\- Improve tyre-to-track grip.
+- Improve tyre-to-track grip.
 
-\- Reduce the likelihood of losing traction during high-speed manoeuvres.
+- Reduce the likelihood of losing traction during high-speed manoeuvres.
 
-\- Improve stability during rapid directional changes.
+- Improve stability during rapid directional changes.
 
 
 
@@ -298,11 +298,11 @@ This system was designed as an additional traction mechanism alongside the rubbe
 
 
 
-\## 4. Line Sensing System
+## 4. Line Sensing System
 
 
 
-\### Pololu QTR-16A
+### Pololu QTR-16A
 
 
 
@@ -322,11 +322,11 @@ This position information is subsequently used by the PID controller to calculat
 
 
 
-\## 5. Main Controller
+## 5. Main Controller
 
 
 
-\### Teensy 4.1
+### Teensy 4.1
 
 
 
@@ -338,27 +338,27 @@ It was selected primarily for its processing capabilities and sufficient analog 
 
 
 
-\*\*Controller responsibilities:\*\*
+**Controller responsibilities:**
 
 
 
-\- Acquiring analog reflectance sensor readings.
+- Acquiring analog reflectance sensor readings.
 
-\- Calculating line position using the QTR library.
+- Calculating line position using the QTR library.
 
-\- Executing the PID control algorithm.
+- Executing the PID control algorithm.
 
-\- Generating differential motor control commands.
+- Generating differential motor control commands.
 
-\- Coordinating the robot's movement.
-
-
-
-\## 6. Control Algorithm
+- Coordinating the robot's movement.
 
 
 
-\### PID-Based Line Following
+## 6. Control Algorithm
+
+
+
+### PID-Based Line Following
 
 
 
@@ -382,11 +382,11 @@ The three PID terms contribute as follows:
 
 
 
-\- \*\*Proportional:\*\* Responds to the current tracking error.
+- **Proportional:** Responds to the current tracking error.
 
-\- \*\*Integral:\*\* Accounts for accumulated tracking error.
+- **Integral:** Accounts for accumulated tracking error.
 
-\- \*\*Derivative:\*\* Responds to changes in tracking error.
+- **Derivative:** Responds to changes in tracking error.
 
 
 
@@ -394,7 +394,7 @@ This enables continuous steering corrections as the robot follows the track.
 
 
 
-\## 7. Hardware Specifications
+## 7. Hardware Specifications
 
 
 
@@ -426,11 +426,11 @@ This enables continuous steering corrections as the robot follows the track.
 
 
 
-\## 8. Competition \& Achievements
+## 8. Competition \& Achievements
 
 
 
-\### TechnoXian 2024
+### TechnoXian 2024
 
 
 
@@ -442,11 +442,11 @@ Although the team did not secure a podium finish in its first year, the experien
 
 
 
-\### TechnoXian 2025
+### TechnoXian 2025
 
 
 
-Building upon the experience gained during the initial development and competition, the team returned the following year and achieved a \*\*2nd-place podium finish\*\*.
+Building upon the experience gained during the initial development and competition, the team returned the following year and achieved a **2nd-place podium finish**.
 
 
 
@@ -454,79 +454,49 @@ This milestone reflected the team's continued development and improvement in com
 
 
 
-\## 9. Technologies \& Tools
+## 9. Technologies \& Tools
 
 
 
-\- \*\*Embedded Systems:\*\* Teensy 4.1, C/C++.
+- **Embedded Systems:** Teensy 4.1, C/C++.
 
-\- \*\*Motor Control:\*\* Brushless DC motors, ESC, Bluejay.
+- **Motor Control:** Brushless DC motors, ESC, Bluejay.
 
-\- \*\*Sensors:\*\* Pololu QTR-16A.
+- **Sensors:** Pololu QTR-16A.
 
-\- \*\*Control Systems:\*\* PID control.
+- **Control Systems:** PID control.
 
-\- \*\*Mechanical Design:\*\* 3D printing, PETG, custom gear design.
+- **Mechanical Design:** 3D printing, PETG, custom gear design.
 
-\- \*\*Electronics:\*\* Custom PCB design.
+- **Electronics:** Custom PCB design.
 
-\- \*\*Prototyping:\*\* Mechanical fabrication and hardware integration.
-
-
-
-\## 10. Repository Structure
+- **Prototyping:** Mechanical fabrication and hardware integration.
 
 
+
+## Repository Structure
 
 ```text
-
 Fast-Line-Follower-Robot/
-
-│
-
 ├── README.md
-
-├── LICENSE
-
 ├── .gitignore
-
-│
-
-├── Firmware/
-
-│   └── Fast\_Line\_Follower/
-
-│
-
-├── Hardware/
-
-│   ├── Schematic/
-
-│   ├── PCB/
-
-│   └── Wiring\_Diagram/
-
-│
-
-├── CAD/
-
-│   ├── Gearbox/
-
-│   └── Wheels/
-
-│
-
+├── LICENSE
 ├── Documentation/
-
-│
-
+│   └── Documentation.md
+├── Hardware/
+│   ├── PCB/
+│   │   └── FLF_PCB.png
+│   └── Schematic/
+│       └── FLF_SCHEMATIC.png
 └── Images/
-
+    ├── FLF_1.jpg
+    ├── FLF_2.jpg
+    └── FLF_3D_1.png
 ```
 
+The repository currently contains documentation, PCB and schematic images, and project photographs/renders. Firmware source files and editable CAD models are not included at this time.
 
-
-\## 11. Future Improvements
+## 11. Future Improvements
 
 
 
@@ -534,33 +504,33 @@ Potential areas for further development include:
 
 
 
-\- Optimization of gear geometry and drivetrain efficiency.
+- Optimization of gear geometry and drivetrain efficiency.
 
-\- Improved vacuum shroud geometry and airflow management.
+- Improved vacuum shroud geometry and airflow management.
 
-\- Further reduction of overall robot weight.
+- Further reduction of overall robot weight.
 
-\- Improved PID tuning and control response.
+- Improved PID tuning and control response.
 
-\- Additional performance measurements and testing.
-
-
-
-\## License
+- Additional performance measurements and testing.
 
 
 
-This project is licensed under the MIT License. See the \[LICENSE](../LICENSE) file for details.
+## License
 
 
 
-\---
+This project is licensed under the MIT License. See the [LICENSE](../LICENSE) file for details.
 
 
 
-\*\*Developed for TechnoXian Robotics Competition.\*\*
+---
 
 
 
-\*Designed, fabricated, and developed with a focus on high-speed robotics, embedded control, and mechanical innovation.\*
+**Developed for TechnoXian Robotics Competition.**
+
+
+
+*Designed, fabricated, and developed with a focus on high-speed robotics, embedded control, and mechanical innovation.*
 
