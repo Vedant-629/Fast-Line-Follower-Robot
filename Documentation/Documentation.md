@@ -6,7 +6,7 @@ A high-speed autonomous line-following robot developed for the TechnoXian roboti
 
 
 
-!\[Project Banner](Images/project-banner.jpg)
+!\[Project Banner](../Images/FLF_3D_1.png)
 
 
 
@@ -550,7 +550,7 @@ Potential areas for further development include:
 
 
 
-This project is licensed under the MIT License. See the \[LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the \[LICENSE](<../LICENSE>) file for details.
 
 
 
