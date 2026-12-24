@@ -3,7 +3,7 @@ A high-speed autonomous line-following robot developed for TechnoXian 2024, feat
 
 # Fast Line Follower Robot
 
-![Fast Line Follower Robot](Images/FLF_3D_1.png)
+![Fast Line Follower Robot](Images/FLF_1.jpg)
 
 A high-speed autonomous line-following robot developed for the TechnoXian robotics competition, featuring a custom brushless drivetrain, integrated PCB chassis, active vacuum traction system, and PID-based line tracking.
 
@@ -239,34 +239,32 @@ This milestone reflected the team's continued development and improvement in com
 - **Electronics:** Custom PCB design.
 - **Prototyping:** Mechanical fabrication and hardware integration.
 
-## 10. Repository Structure
+## Technical Documentation
+
+See [Documentation/Documentation.md](Documentation/Documentation.md) for the detailed project write-up.
+
+## Repository Structure
 
 ```text
 Fast-Line-Follower-Robot/
-│
 ├── README.md
 ├── LICENSE
-├── .gitignore
-│
-├── Firmware/
-│   └── Fast_Line_Follower/
-│
-├── Hardware/
-│   ├── Schematic/
-│   ├── PCB/
-│   └── Wiring_Diagram/
-│
-├── CAD/
-│   ├── Gearbox/
-│   └── Wheels/
-│
 ├── Documentation/
-│
+│   └── Documentation.md
+├── Hardware/
+│   ├── PCB/
+│   │   └── FLF_PCB.png
+│   └── Schematic/
+│       └── FLF_SCHEMATIC.png
 └── Images/
-    └── robot.jpg
+    ├── FLF_1.jpg
+    ├── FLF_2.jpg
+    └── FLF_3D_1.png
 ```
 
-## 11. Future Improvements
+The repository currently contains documentation, PCB and schematic images, and project photographs/renders. Firmware source files and editable CAD models are not included at this time.
+
+## Future Improvements
 
 Potential areas for further development include:
 
